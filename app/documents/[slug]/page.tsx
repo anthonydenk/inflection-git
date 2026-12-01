@@ -32,7 +32,7 @@ const DOCUMENTS: Doc[] = [
     breadcrumb: "ADV Part 2A",
     heading: "Form ADV Part 2A",
     sub: "The firm brochure: services, fees, conflicts of interest, and disciplinary history.",
-    meta: "19 pages",
+    meta: "22 pages",
     label: "ADV Part 2A",
     file: "/documents/ADVpt4.pdf",
   },
