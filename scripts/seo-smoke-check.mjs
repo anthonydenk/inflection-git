@@ -455,11 +455,11 @@ assert(
 
 const disclosureDocumentHashes = {
   "documents/ADVpt4.pdf":
-    "f37eb28c65ce8d61852a687c5a94e34945d9ac2ad70d7b46f5173f892a87d331",
+    "bdfbe56e6ba960b2a10a834a45489704a26ab24c5b1a564948a7427a75751465",
   "documents/adv-part-2b.pdf":
     "a7137bcf4fc401ca57d9d60a790206b7e47242df034a12389c46d9836f258cd9",
   "documents/CRSForm2.pdf":
-    "16b52f83d808c5c7c1050d310bb34ed5ad384eec24af83bdb24d0e27fa4f4329",
+    "b82322ad934a1538e1e7a2c1217a7763988f81994aa5bcf6b6176072a2c27a8a",
 };
 for (const [file, expectedHash] of Object.entries(disclosureDocumentHashes)) {
   const actualHash = createHash("sha256")
